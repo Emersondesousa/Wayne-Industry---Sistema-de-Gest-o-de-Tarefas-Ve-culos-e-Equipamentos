@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Container principal */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f1f1f, #3a3a3a); /* cores combinando */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Imagem de login */
+.login-container img {
+    width: 150px;       /* tamanho menor */
+    height: auto;       /* mantém proporção */
+    margin-bottom: 30px;
+    border-radius: 10px; /* cantos arredondados */
+    object-fit: cover;
+}
+
+/* Formulário */
+#login {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 350px;  /* largura máxima */
+    background-color: #2c2c2c;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Labels e Inputs */
+#login label {
+    color: #f0f0f0;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+#login input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Botões */
+#login button, #btn-cadastrar {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f9a825; /* amarelo escuro */
+    color: #1f1f1f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login button:hover, #btn-cadastrar:hover {
+    background-color: #ffca28; /* hover mais claro */
+}
+
+/* Caixa de cadastro */
+.cadastro {
+    margin-top: 15px;
+    color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+    .login-container img {
+        width: 120px;
+    }
+
+    #login {
+        padding: 15px;
+    }
+
+    #login input, #login button, #btn-cadastrar {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Formulário de cadastro */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 350px;  /* mesma largura do login */
+    background-color: #2c2c2c;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    margin-top: 20px;
+    gap: 10px;
+}
+
+/* Labels e Inputs */
+.formulario label {
+    color: #f0f0f0;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.formulario input, .formulario select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #3a3a3a;
+    color: #f0f0f0;
+}
+
+/* Botões do formulário de cadastro */
+.formulario button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f9a825; /* amarelo escuro */
+    color: #1f1f1f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #ffca28;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+    .formulario {
+        padding: 15px;
+    }
+
+    .formulario input, .formulario select, .formulario button {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

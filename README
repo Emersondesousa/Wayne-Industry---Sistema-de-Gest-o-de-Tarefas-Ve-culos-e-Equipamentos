@@ -1,0 +1,70 @@
+# Wayne Industry - Sistema de Gestão
+
+Este projeto é um **sistema de gerenciamento de tarefas, veículos e equipamentos** inspirado na indústria Wayne do Batman. Foi desenvolvido com **HTML, CSS, JavaScript (frontend) e FastAPI (backend)**, com objetivo de treinar manipulação de DOM, chamadas assíncronas e lógica de CRUD.
+
+---
+
+## Funcionalidades
+
+1. **Login e cadastro de usuários**
+   - Login com email e senha.
+   - Cadastro de usuários com nome, email, senha e cargo.
+   - Tipos de usuários:
+     - **Administrador**: Acesso completo, pode criar, editar e excluir tarefas, equipamentos e veículos.
+     - **Gerente**: Pode criar, editar e visualizar tarefas, equipamentos e veículos, mas não excluir.
+     - **Funcionário**: Pode apenas visualizar tarefas, equipamentos e veículos.
+
+2. **Dashboard**
+   - Menu lateral com:
+     - Logo/imagem da empresa
+     - Botões: **Tarefas**, **Equipamentos**, **Veículos**
+   - Cada seção exibe uma lista dinâmica criada em JS.
+   - Botões de ação:
+     - **Nova Tarefa/Equipamento/Veículo** (para Administradores e Gerentes)
+     - **Editar/Excluir** (apenas Administrador pode excluir, Gerente pode editar)
+   - Área central atualiza conforme a aba selecionada.
+
+3. **Cadastro e Edição**
+   - Formulários dinâmicos criados via JavaScript.
+   - Ao cadastrar ou editar, os dados são enviados para o backend FastAPI via `fetch` em JSON.
+   - Validação básica de campos (alerta caso algum esteja vazio).
+
+4. **Logout**
+   - Botão "Sair" limpa dados do localStorage e redireciona para a página de login.
+
+---
+
+## Estrutura do projeto
+
+frontend/
+├─ Login/
+│ ├─ index.html
+│ └─ style-login.css
+├─ Dashboard/
+│ ├─ index.html
+│ ├─ style.css
+│ └─ script.js
+backend/
+├─ main.py (FastAPI)
+└─ ... (demais arquivos e modelos)
+
+
+- O frontend está separado em pastas de Login e Dashboard.
+- O backend é um servidor FastAPI que fornece endpoints para login, usuários, tarefas, equipamentos e veículos.
+
+---
+
+## Como usar
+
+### 1. Ativar FastAPI
+
+pip install fastapi uvicorn
+cd backend
+python main.py --reload
+uvicorn main:app --reload
+
+### 2. Abrir pasta frontend/ Login
+
+acessar o arquivo index.html
+rodar no navegador
+

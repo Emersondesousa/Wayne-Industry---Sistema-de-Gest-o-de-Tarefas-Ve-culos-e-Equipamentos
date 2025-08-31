@@ -1,0 +1,226 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/* Menu lateral */
+.menu-lateral {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    height: 100%;
+    background: linear-gradient(180deg, #1f1f1f, #333);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+}
+
+.menu-lateral img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 30px;
+    border: 2px solid #f9a825;
+}
+
+.menu-lateral button {
+    width: 100%;
+    padding: 12px 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2c2c2c;
+    color: #f0f0f0;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-lateral button:hover {
+    background-color: #f9a825;
+    color: #1f1f1f;
+}
+
+/* Container principal */
+.container {
+    margin-left: 220px; /* espaço para o menu lateral */
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Listas de tarefas, equipamentos e veículos */
+.container ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.container li {
+    background-color: #fff;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container li button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+/* Formulários (tarefas, equipamentos, veículos) */
+.form-tarefa, .form-equipamento, .form-veiculo {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.form-tarefa input, .form-equipamento input, .form-veiculo input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Botões de formulário */
+.btn-cad, .btn-volt, .btn-salvar, .btn-cancel {
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f9a825;
+    color: #1f1f1f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-cad:hover, .btn-volt:hover, .btn-salvar:hover, .btn-cancel:hover {
+    background-color: #ffca28;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .menu-lateral {
+        width: 60px;
+        padding: 10px 5px;
+    }
+
+    .menu-lateral img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 15px;
+    }
+
+    .menu-lateral button {
+        padding: 8px 5px;
+        font-size: 12px;
+    }
+
+    .container {
+        margin-left: 60px;
+        padding: 10px;
+    }
+}
+
+/* Botão de adicionar nova tarefa/equipamento/veículo */
+.btn-add {
+    background-color: #4caf50; /* verde chamativo */
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background-color: #45a049;
+}
+
+/* Botões de edição */
+button.editar {
+    background-color: #2196f3; /* azul */
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button.editar:hover {
+    background-color: #0b7dda;
+}
+
+/* Botões de exclusão */
+button.excluir {
+    background-color: #f44336; /* vermelho */
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button.excluir:hover {
+    background-color: #da190b;
+}
+
+/* Botão de Sair */
+#btn-sair {
+    width: 100%;
+    padding: 12px 10px;
+    margin-top: auto; /* empurra para o final do menu lateral */
+    border: none;
+    border-radius: 8px;
+    background-color: #f44336; /* vermelho */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn-sair:hover {
+    background-color: #da190b;
+}
+/* Botão de Sair */
+#btn-sair {
+    width: 100%;
+    padding: 12px 10px;
+    margin-top: auto; /* empurra para o final do menu lateral */
+    border: none;
+    border-radius: 8px;
+    background-color: #f44336; /* vermelho */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn-sair:hover {
+    background-color: #da190b;
+}
